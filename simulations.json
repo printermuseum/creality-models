@@ -6,7 +6,7 @@
  "address": "https://printermuseum.github.io/creality-models/",
  "source": "https://github.com/printermuseum/creality-models",
  "museum": "https://printermuseum.xyz/creality/",
- "card": "models/ender-3/card.jpg"
+ "card": "card.jpg"
 },
 "simulations": [
 
