@@ -1,6 +1,6 @@
 {
  "kind": "recreation",
- "title": "Recreation of the Creality Ender-3 by Creality",
+ "title": "2018",
  "check": {
   "unchanged_parts": 553,
   "method": "Original STEP solid and placement retained. Display mesh compared against CAD bounds (0.15 mm) and volume (3%).",

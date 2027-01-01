@@ -1,6 +1,6 @@
 {
  "kind": "recreation",
- "title": "Recreation of the Creality CR-10 by Creality",
+ "title": "2016",
  "check": {
   "unchanged_parts": 508,
   "method": "770 original solids checked by name, world bounds (0.15 mm) and mesh volume (3%). See maker.csv.",
