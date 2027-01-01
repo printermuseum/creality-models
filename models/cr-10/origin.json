@@ -1,0 +1,41 @@
+{
+ "kind": "recreation",
+ "title": "Recreation of the Creality CR-10 by Creality",
+ "check": {
+  "unchanged_parts": 508,
+  "method": "770 original solids checked by name, world bounds (0.15 mm) and mesh volume (3%). See maker.csv.",
+  "differences": [
+   {
+    "part": "Fasteners and drives",
+    "what": "Stock bodies replaced by standard fasteners and motors, drives refitted.",
+    "evidence": "Creality's parts list; maker.csv in the source archive"
+   },
+   {
+    "part": "Boards",
+    "what": "Controller and bed switch drawn with their parts. How the controller is held in the box is not known.",
+    "evidence": "Creality's board files of August 2018; the bed switch is approximate"
+   },
+   {
+    "part": "Wiring",
+    "what": "Cables, sleeves and plugs added. Routes inside the box and core colours are estimates.",
+    "evidence": "Creality's cable drawings 400306151 to 153, 234 and 235"
+   },
+   {
+    "part": "Filament tube",
+    "what": "Laid in one even arc. At some heights of the head it touches the space of the top rail.",
+    "evidence": "Its length of 440 mm is from Creality's parts list"
+   },
+   {
+    "part": "Display, colours, trim",
+    "what": "Display picture, strips, clips and colours added.",
+    "evidence": "Photos of the printer"
+   }
+  ],
+  "on": "2027-01-01",
+  "model_sha256": "99df6b798113527fa29719ecfe839cb9a4af1219cf80f25603a3658b4782a652"
+ },
+ "name": "Creality CR-10",
+ "maker": "Creality",
+ "source": "https://github.com/CrealityOfficial/CR-10",
+ "licence": "GPL 3.0"
+}

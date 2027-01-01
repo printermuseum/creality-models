@@ -1,0 +1,24 @@
+{
+"site": {
+ "title": "Creality",
+ "back": "All Creality printers",
+ "about": "Creality's CR-10 of 2016, Ender-3 of 2018 and Ender-5 Pro of 2019 in CAD. Move them by hand or build one step by step.",
+ "address": "https://printermuseum.github.io/creality-models/",
+ "source": "https://github.com/printermuseum/creality-models",
+ "museum": "https://printermuseum.xyz/creality/",
+ "card": "models/ender-3/card.jpg"
+},
+"simulations": [
+
+],
+"models": [
+{"model": "ender-3", "title": "Creality Ender-3", "about": "Creality's best-known printer, 2018, move X, Y and Z by hand", "covers": true},
+{"model": "cr-10", "title": "Creality CR-10", "about": "Creality's large printer, first version of 2016, move X, Y and Z by hand", "covers": true},
+{"model": "ender-5-pro", "title": "Creality Ender-5 Pro", "about": "Creality's cube printer of 2019, move X, Y and Z by hand", "covers": true}
+],
+"guides": [
+{"build": "ender-3", "title": "Build the Creality Ender-3", "about": "Creality's best-known printer, 2018, in 150 steps, each with its parts", "card": "Put a Creality Ender-3 together step by step: 150 steps in 3D, each with the parts you need."},
+{"build": "cr-10", "title": "Build the Creality CR-10", "about": "Creality's large printer, first version of 2016, as a kit and then every unit in detail, in 150 steps, each with its parts", "card": "Put a Creality CR-10 together step by step: 150 steps in 3D, each with the parts you need."},
+{"build": "ender-5-pro", "title": "Build the Creality Ender-5 Pro", "about": "Creality's cube printer of 2019 in 135 steps, each with its parts", "card": "Put a Creality Ender-5 Pro by Creality together step by step: 135 steps in 3D, each with the parts you need."}
+]
+}
