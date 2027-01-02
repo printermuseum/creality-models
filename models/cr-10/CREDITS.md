@@ -9,3 +9,5 @@ Printer Museum wrote the guide and adapted the Ender-3 guide compiler for the CR
 The assembly sequence refers to Creality’s CR-10 series V.2 booklet and numbered cable drawings. Reference photos by 3Dnatives, MakerHacks and Random Nerd Tutorials informed the model. No photo, manual page, drawing sheet or separate logo is included. The shared viewer retains its own notices, including the Three.js licence.
 
 Printer Museum revised the cable routes, band positions and surface normals on 1 January 2027 under the same licence. The guide and simulation share one mesh. All original part triangles are retained.
+
+Printer Museum, 2 January 2027. Repaired visibility groups and plug housings, added estimated reel, tape and original markings, and adjusted finishes. Changes are distributed under GNU GPL version 3. The reel and tape are optional supplies. The marks do not reproduce certification labels or serial numbers.
