@@ -4,21 +4,26 @@
   "maker": "Creality",
   "name": "Ender-5 Pro",
   "source": "Measurements and supplied photos",
-  "licence": "Project drawings and catalogue hardware. CC0 motion library.",
+  "licence": "Project drawings and catalog hardware. CC0 motion library.",
   "files": [
     "model.glb.gz",
     "motion.json",
     "timeline.json.gz"
   ],
   "check": {
-    "on": "R11 public model",
+    "on": "R12 public model",
     "unchanged_parts": 0,
-    "model_sha256": "59062a634598ae7cd4dd0beffc93eb67a74bd2fea5234d583808ea0f886d5914",
+    "model_sha256": "4ebbe6ff82f0ececa0daced7db349ad6c988bd403681083564f4949853f716ec",
     "differences": [
       {
         "part": "Ender-5 Pro",
-        "what": "Colours, feeder, head cover, display page, spool holder, bed carrier, tray front and cable paths",
-        "evidence": "Creality catalogue photo, Creality guidebook and assembly photographs"
+        "what": "Colors, feeder, head cover, display page, spool holder, bed carrier, tray front, and cable paths",
+        "evidence": "Creality catalog photo, Creality guidebook, and assembly photographs"
+      },
+      {
+        "part": "Z bearing plate and stop screw",
+        "what": "Plate drawn at its full 210 x 60 x 4 mm with its holes. Stop screw with two zinc knobs and a spring, seated in the plate",
+        "evidence": "Assembly photographs of the lift, seen from behind"
       }
     ]
   },
